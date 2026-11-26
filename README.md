@@ -1,6 +1,6 @@
-<a href="https://blackmetalforest.github.io/Funee-Spinning-GIF/"><img src="content/Funee%20Spinning%20GIF%20Maker%20spin.webp" alt="Funee Spinning GIF Maker"></a>
+<a href="https://funeetools.github.io/Funee-Spinning-GIF-Maker/"><img src="content/Funee%20Spinning%20GIF%20Maker%20spin.webp" alt="Funee Spinning GIF Maker"></a>
 
-**[Open the FSGM Webapp →](https://blackmetalforest.github.io/Funee-Spinning-GIF/)**
+**[Open the FSGM Webapp →](https://funeetools.github.io/Funee-Spinning-GIF-Maker/)**
 
 Drop in a 3D model, and configure a perfectly looping spinning animation. Export it as a GIF,
 animated WebP, APNG, or a ZIP of frames.
