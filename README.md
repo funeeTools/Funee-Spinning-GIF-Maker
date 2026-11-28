@@ -1381,7 +1381,7 @@ and timing verified.
 
 ## Versions
 
-**Current version: 1.0.1.** The first release was 1.0.0. What changed in each release is
+**Current version: 1.0.2.** The first release was 1.0.0. What changed in each release is
 in [CHANGELOG.md](CHANGELOG.md).
 
 Numbers are **MAJOR.MINOR.PATCH**:
